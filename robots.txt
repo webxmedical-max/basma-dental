@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Sitemap: https://basma-dental.webxmed.ma/sitemap.xml
